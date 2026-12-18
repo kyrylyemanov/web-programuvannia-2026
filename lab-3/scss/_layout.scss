@@ -1,0 +1,61 @@
+@use "variables" as v;
+@use "mixins" as m;
+
+.wrap { width: min(calc(100% - 2rem), 1240px); margin-inline: auto; }
+main.wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: v.$md; padding-block: v.$lg; }
+.paper, .warning, .intro { @include m.panel; }
+.paper > h2 { margin-bottom: v.$md; }
+
+.top {
+  background: v.$paper;
+  border-bottom: 1px solid v.$line;
+}
+.top .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: v.$xs v.$lg;
+  padding-block: v.$sm;
+}
+.top nav { display: flex; flex-wrap: wrap; gap: v.$xs v.$sm; }
+.top nav a { padding-block: .3rem; }
+
+.intro {
+  display: grid;
+  gap: v.$lg;
+  align-items: center;
+  @include m.up(v.$tablet) { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+.metrics {
+  @include m.columns(1);
+  @include m.up(v.$tablet) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @include m.up(v.$desktop) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+.cards {
+  @include m.columns(1);
+  @include m.up(v.$tablet) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @include m.up(v.$desktop) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+form {
+  @include m.columns(1);
+  align-items: start;
+  margin-top: v.$md;
+  @include m.up(v.$tablet) { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+.fields {
+  @include m.columns(1);
+  @include m.up(v.$tablet) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.foot .wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: v.$xs v.$md;
+  padding-block: v.$lg;
+  @include m.up(v.$tablet) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
