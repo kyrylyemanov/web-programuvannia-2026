@@ -1,0 +1,17 @@
+@use "variables" as v;
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 1rem/1.55 system-ui, sans-serif;
+  color: v.$ink;
+  background: v.$bg;
+}
+h1, h2, h3, p, dl, dd { margin: 0; }
+h1, h2, h3 { line-height: 1.15; }
+h1 { font-size: clamp(2rem, 5vw, 3.75rem); }
+h2 { font-size: clamp(1.45rem, 3vw, 2.1rem); }
+h3 { font-size: 1.125rem; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+:focus-visible { outline: 3px solid #287e5a; outline-offset: 3px; }
