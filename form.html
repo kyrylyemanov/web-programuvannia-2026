@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запропонувати місто | Мої 3 найкращі міста світу</title>
+</head>
+<body>
+  <header>
+    <p>Подорожній блог</p>
+    <nav aria-label="Основна навігація">
+      <ul>
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lviv.html">Львів</a></li>
+      <li><a href="prague.html">Прага</a></li>
+      <li><a href="barcelona.html">Барселона</a></li>
+      <li><a href="form.html" aria-current="page">Запропонувати місто</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Запропонувати місто</h1>
+    <p>Навчальна форма. Вона перевіряє поля засобами HTML, але серверного приймання чи збереження даних немає. Для перевірки використовуйте вигадані дані: GET додає їх до адреси сторінки.</p>
+    <form action="form.html" method="get">
+      <fieldset>
+        <legend>Контакт і пропозиція</legend>
+        <p><label for="visitor">Ім’я</label><br>
+        <input id="visitor" name="visitor" type="text" required maxlength="70"></p>
+        <p><label for="email">Електронна пошта</label><br>
+        <input id="email" name="email" type="email" required></p>
+        <p><label for="city">Місто</label><br>
+        <input id="city" name="city" type="text" required maxlength="80"></p>
+        <p><label for="country">Країна</label><br>
+        <input id="country" name="country" type="text" required maxlength="80"></p>
+        <p><label for="type">Тип пропозиції</label><br>
+        <select id="type" name="type" required>
+          <option value="">Оберіть варіант</option>
+          <option value="architecture">Архітектура</option>
+          <option value="nature">Природа</option>
+          <option value="food">Гастрономія</option>
+          <option value="other">Інше</option>
+        </select></p>
+        <p><label for="reason">Чому варто відвідати це місто?</label><br>
+        <textarea id="reason" name="reason" rows="4" cols="32" required maxlength="500"></textarea></p>
+        <p><input id="route" name="route" value="yes" type="checkbox"> <label for="route">Запропонувати місто для пішого маршруту</label></p>
+        <p><button type="submit">Надіслати тестові дані</button></p>
+      </fieldset>
+    </form>
+  </main>
+  <footer><p>Навчальний проєкт із WEB-програмування, 2026.</p></footer>
+</body>
+</html>
