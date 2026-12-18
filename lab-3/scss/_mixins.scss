@@ -1,0 +1,18 @@
+@use "variables" as v;
+
+@mixin up($width) {
+  @media (min-width: $width) { @content; }
+}
+
+@mixin columns($count) {
+  display: grid;
+  grid-template-columns: repeat($count, minmax(0, 1fr));
+  gap: v.$md;
+}
+
+@mixin panel($background: v.$paper) {
+  border: 1px solid v.$line;
+  border-radius: v.$radius;
+  padding: clamp(v.$md, 3vw, v.$xl);
+  background: $background;
+}
