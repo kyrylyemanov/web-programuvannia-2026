@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Акустична варта | Моніторинг міського шуму</title>
+<link rel="stylesheet" href="css/main.css">
+<script defer src="./js/monitoring.js"></script>
+<script defer src="./js/domain.js"></script>
+<script defer src="./js/service.js"></script>
+<script defer src="./js/sensors-ui.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#home"><span class="mark" aria-hidden="true">◈</span> Акустична варта</a>
+<p class="tagline">Вимірюємо шум. Допомагаємо зробити місто тихішим.</p>
+<nav aria-label="Основна навігація">
+<a href="#monitoring">Моніторинг</a><a href="#services">Послуги</a><a href="#measurements">Журнал</a><a href="#order">Заявка</a>
+</nav>
+</div>
+</header>
+<main id="home" class="wrap">
+<section class="intro" aria-labelledby="intro-title">
+<div class="hero-copy">
+<p class="eyebrow">МІСЬКЕ СЕРЕДОВИЩЕ · АКУСТИКА</p>
+<h1 id="intro-title">Шум має вимірюватися, а не вгадуватися.</h1>
+<p>«Акустична варта» встановлює тимчасові датчики, вимірює рівень шуму та готує звіти для житлових комплексів, підприємств і міських просторів.</p>
+<p class="demo">Навчальний макет: компанія, вимірювання та контакти умовні.</p>
+</div>
+<div class="sensor" aria-hidden="true"><span></span><i></i><b></b></div>
+</section>
+<section id="monitoring" class="paper measurement" aria-labelledby="monitor-title">
+<p class="eyebrow">ПОТОЧНИЙ МОНІТОРИНГ</p>
+<h2 id="monitor-title">Житловий квартал «Південний»</h2>
+<dl class="metrics">
+<div><dt>Об’єкт</dt><dd>Квартал «Південний»</dd></div>
+<div><dt>Статус</dt><dd><span class="pill">Активний</span></dd></div>
+<div><dt>Середній рівень</dt><dd>58 дБА</dd></div>
+<div><dt>Період</dt><dd>14–18 грудня 2026</dd></div>
+<div><dt>Точки вимірювання</dt><dd>4</dd></div>
+</dl>
+</section>
+<section id="sensors" class="paper" aria-labelledby="sensors-title">
+<p class="eyebrow">МЕРЕЖА МОНІТОРИНГУ</p>
+<h2 id="sensors-title">Активні датчики</h2>
+<div class="sensor-cards" id="sensor-cards"></div>
+<p id="sensor-summary" class="sensor-summary" aria-live="polite"></p>
+</section>
+<section id="services" class="paper" aria-labelledby="services-title">
+<p class="eyebrow">ЩО МИ РОБИМО</p>
+<h2 id="services-title">Напрями роботи</h2>
+<div class="cards">
+<article class="service-card"><p class="step">01</p><h3>Житлові квартали</h3><p>Денні та нічні вимірювання біля фасадів і в дворах.</p></article>
+<article class="service-card"><p class="step">02</p><h3>Підприємства</h3><p>Аналіз впливу обладнання, транспорту та вентиляції.</p></article>
+<article class="service-card"><p class="step">03</p><h3>Міські простори</h3><p>Порівняння рівнів шуму на вулицях, площах і в парках.</p></article>
+<article class="service-card"><p class="step">04</p><h3>Масові події</h3><p>Моніторинг шуму біля майданчика та найближчого житла.</p></article>
+</div>
+</section>
+<aside class="warning" id="warning" aria-labelledby="warning-title">
+<span class="status">УВАГА</span><h2 id="warning-title">Підвищений рівень біля проїзду</h2>
+<p>На точці П-02 зафіксовано 67 дБА. Рекомендуємо повторне вимірювання в години найбільшого транспортного навантаження. Статуси в журналі демонстраційні, а не висновок про дотримання нормативів.</p>
+</aside>
+<section id="measurements" class="paper" aria-labelledby="measurement-title">
+<p class="eyebrow">МІСЦЯ І РЕЗУЛЬТАТИ</p>
+<h2 id="measurement-title">Останні вимірювання</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-labelledby="measurement-title"><table><caption>Демонстраційні дані за грудень 2026</caption>
+<thead><tr><th scope="col">Дата</th><th scope="col">Місце</th><th scope="col">Рівень</th><th scope="col">Статус</th></tr></thead>
+<tbody>
+<tr><td><time datetime="2026-12-18">18.12.2026</time></td><td>П-01 · Двір</td><td>54 дБА</td><td>Без позначок</td></tr>
+<tr><td><time datetime="2026-12-17">17.12.2026</time></td><td>П-02 · Біля проїзду</td><td>67 дБА</td><td>Потрібна перевірка</td></tr>
+<tr><td><time datetime="2026-12-16">16.12.2026</time></td><td>П-03 · Сквер</td><td>53 дБА</td><td>Без позначок</td></tr>
+<tr><td><time datetime="2026-12-15">15.12.2026</time></td><td>П-04 · Фасад</td><td>58 дБА</td><td>Без позначок</td></tr>
+</tbody></table></div>
+</section>
+<section id="order" class="paper" aria-labelledby="order-title">
+<p class="eyebrow">ЗВОРОТНИЙ ЗВ’ЯЗОК</p>
+<h2 id="order-title">Замовити дослідження</h2>
+<p id="form-help">Це макет форми без сервера. Використовуйте лише тестові дані.</p>
+<form action="#order" method="get" aria-describedby="form-help">
+<div class="fields"><div><label for="fullname">Ім’я</label><input type="text" id="fullname" name="fullname" required></div>
+<div><label for="email">Електронна пошта</label><input type="email" id="email" name="email" required></div>
+<div><label for="object">Тип об’єкта</label><select id="object" name="object" required><option value="">Оберіть тип</option><option>Житловий квартал</option><option>Підприємство</option><option>Міський простір</option><option>Подія</option></select></div>
+<div><label for="period">Бажаний період</label><input type="text" id="period" name="period" placeholder="Наприклад, 21–24 грудня" required></div></div>
+<div class="form-notes"><label for="description">Опис завдання</label><textarea id="description" name="description" rows="4" required></textarea>
+<button type="submit">Перевірити заявку</button></div>
+</form>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><strong>Акустична варта</strong><p>Навчальний контакт: <a href="mailto:info@example.com">info@example.com</a> · 2026</p></div></footer>
+</body>
+</html>
